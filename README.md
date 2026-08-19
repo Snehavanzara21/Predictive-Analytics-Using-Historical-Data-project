@@ -30,10 +30,10 @@ This system analyzes historical data to:
 5. Provide Alerts - Get notified about significant predicted changes
 
 Run the system
-# For Streamlit Dashboard
+For Streamlit Dashboard
 streamlit run app.py
 
-# for command-line version
+For command-line version
 python predictive_analytics.py
 
 screenshots:
